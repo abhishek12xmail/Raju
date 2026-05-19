@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAJU BROTHER</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:black;
+    overflow:hidden;
+    font-family:Arial;
+}
+
+/* Animated Background */
+
+body::before{
+    content:'';
+    position:absolute;
+    width:300%;
+    height:300%;
+    background:
+    radial-gradient(circle,#00ffff22 10%,transparent 10%),
+    radial-gradient(circle,#ff00ff22 10%,transparent 10%);
+    background-size:150px 150px;
+    animation:bgmove 8s linear infinite;
+}
+
+@keyframes bgmove{
+
+    from{
+        transform:translate(0,0);
+    }
+
+    to{
+        transform:translate(-150px,-150px);
+    }
+
+}
+
+/* Neon Text */
+
+h1{
+    position:relative;
+    font-size:110px;
+    color:white;
+    letter-spacing:8px;
+    text-transform:uppercase;
+
+    text-shadow:
+    0 0 5px #00ffff,
+    0 0 10px #00ffff,
+    0 0 20px #00ffff,
+    0 0 40px #00ffff,
+    0 0 80px #00ffff;
+
+    animation:flicker 2s infinite alternate;
+}
+
+/* Flicker Animation */
+
+@keyframes flicker{
+
+    0%{
+        opacity:1;
+    }
+
+    10%{
+        opacity:0.5;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    30%{
+        opacity:0.6;
+    }
+
+    40%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:1;
+    }
+
+}
+
+/* Floating Lights */
+
+.light{
+    position:absolute;
+    width:20px;
+    height:20px;
+    border-radius:50%;
+    background:#00ffff;
+    box-shadow:0 0 20px #00ffff;
+    animation:float 6s linear infinite;
+}
+
+.light:nth-child(1){
+    left:10%;
+    animation-duration:5s;
+}
+
+.light:nth-child(2){
+    left:30%;
+    animation-duration:8s;
+}
+
+.light:nth-child(3){
+    left:50%;
+    animation-duration:6s;
+}
+
+.light:nth-child(4){
+    left:70%;
+    animation-duration:7s;
+}
+
+.light:nth-child(5){
+    left:90%;
+    animation-duration:5s;
+}
+
+@keyframes float{
+
+    from{
+        transform:translateY(100vh);
+    }
+
+    to{
+        transform:translateY(-100vh);
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="light"></div>
+<div class="light"></div>
+<div class="light"></div>
+<div class="light"></div>
+<div class="light"></div>
+
+<h1>RAJU BROTHER</h1>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RAJU BROTHER</title>
+
+<style>
+
+body{
+    margin:0;
+    padding:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:black;
+    overflow:hidden;
+    font-family:Arial;
+}
+
+/* Animated Background */
+
+body::before{
+    content:'';
+    position:absolute;
+    width:300%;
+    height:300%;
+    background:
+    radial-gradient(circle,#00ffff22 10%,transparent 10%),
+    radial-gradient(circle,#ff00ff22 10%,transparent 10%);
+    background-size:150px 150px;
+    animation:bgmove 8s linear infinite;
+}
+
+@keyframes bgmove{
+
+    from{
+        transform:translate(0,0);
+    }
+
+    to{
+        transform:translate(-150px,-150px);
+    }
+
+}
+
+/* Neon Text */
+
+h1{
+    position:relative;
+    font-size:110px;
+    color:white;
+    letter-spacing:8px;
+    text-transform:uppercase;
+
+    text-shadow:
+    0 0 5px #00ffff,
+    0 0 10px #00ffff,
+    0 0 20px #00ffff,
+    0 0 40px #00ffff,
+    0 0 80px #00ffff;
+
+    animation:flicker 2s infinite alternate;
+}
+
+/* Flicker Animation */
+
+@keyframes flicker{
+
+    0%{
+        opacity:1;
+    }
+
+    10%{
+        opacity:0.5;
+    }
+
+    20%{
+        opacity:1;
+    }
+
+    30%{
+        opacity:0.6;
+    }
+
+    40%{
+        opacity:1;
+    }
+
+    100%{
+        opacity:1;
+    }
+
+}
+
+/* Floating Lights */
+
+.light{
+    position:absolute;
+    width:20px;
+    height:20px;
+    border-radius:50%;
+    background:#00ffff;
+    box-shadow:0 0 20px #00ffff;
+    animation:float 6s linear infinite;
+}
+
+.light:nth-child(1){
+    left:10%;
+    animation-duration:5s;
+}
+
+.light:nth-child(2){
+    left:30%;
+    animation-duration:8s;
+}
+
+.light:nth-child(3){
+    left:50%;
+    animation-duration:6s;
+}
+
+.light:nth-child(4){
+    left:70%;
+    animation-duration:7s;
+}
+
+.light:nth-child(5){
+    left:90%;
+    animation-duration:5s;
+}
+
+@keyframes float{
+
+    from{
+        transform:translateY(100vh);
+    }
+
+    to{
+        transform:translateY(-100vh);
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="light"></div>
+<div class="light"></div>
+<div class="light"></div>
+<div class="light"></div>
+<div class="light"></div>
+
+<h1>RAJU BROTHER</h1>
+
+</body>
+</html>
